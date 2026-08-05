@@ -1,187 +1,606 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <!-- head
-
-        Purpose:
-        - Title used here shows up in the browser tab
-        - Link to the favicon (small image that appears in the browser tab)
-        - Link to the CSS file (used to style the webpage)
-
-        When To Modify:
-        - [ ] Project 2 (REQUIRED FEATURE) 
-        - [ ] Project 2 (STRETCH FEATURE) (favicon)
-        - [ ] Any time after
-        -->
         <title>Kickpass</title>
         <link rel="stylesheet" href="style.css">
-        
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
        
     </head>
-    
+  
     <body class="dark-mode">
-        <img src="kickpass.png" alt="Kickpass Logo" width="50" height="50">
-        <!-- navbar [PLACEHOLDER] [ADDED IN UNIT 4] -->
-         <nav>
-    <a href="#About">About</a>
-    <a href="#What To Expect">Facts</a>
-    <a href="#Interesting Facts">Interesting Facts</a>
-    <button class="theme-button">Toggle Dark Mode</button>
-</nav>
+<nav class="navbar">
 
-        <!-- headings
+    <div class="nav-left">
+        <div class="nav-logo">
+          <img src="kickpass.png"  alt="KickPass">
+        <h2>KickPass</h2>
+        </div>
+    </div>
 
-        Purpose:
-        - Main header section of the webpage
-        - Contains the title, subtitle, image, and key buttons for the webpage
+    <ul class="nav-links">
 
-        When To Modify:
-        - [ ] Project 2 (REQUIRED FEATURE) 
-        - [ ] Project 3 (REQUIRED FEATURE) 
-        - [ ] Project 4 (REQUIRED FEATURE) 
-        - [ ] Any time after
-        -->
-        
-        <h1>Kickpass</h1>
-        <h2>Explore Football Beyond the Final Score</h2>
-        <button type="button" class="button">Group standings</button>
-        <button type="button" class="button">Team analytics</button>
-        <a href="https://www.fifa.com/en/tickets" class="button">Official tickets</a>
-        <a href="https://www.espn.com/soccer/schedule/_/league/fifa.world" class="button">Match schedule</a>
-        <a href="https://inside.fifa.com/fifa-world-ranking/men" class="button">World ranking</a>
-        <br>
-        <br>
-         <img src="wcfinal.jpg" class="fact-image">
-         <div class="final-info">
+        <li><a href="#about">About</a></li>
 
-         <h3> FIFA World Cup 2026 Final</h3>
+        <li><a href="#dashboard">Dashboard</a></li>
 
-        <ul>
-             <li><strong>Date:</strong> July 19, 2026</li>
-             <li><strong>Venue:</strong> MetLife Stadium</li>
-             <li><strong>Location:</strong> East Rutherford, New Jersey, USA</li>
-             <li><strong>Kick-off:</strong> 3:00 PM EDT</li>
+        <li><a href="#prediction">Predictions</a></li>
+
+        <li><a href="#facts">Interesting Facts</a></li>
+
     </ul>
 
-</div>
-        <br>
-        <br>
-        <br>
-        <!-- about
+    <button class="theme-button">
+        🌙
+    </button>
 
-        Purpose:
-        - Section for general info about the event
-        - Contains a video, description, and key points about the event
+</nav>
 
-        When To Modify:
-        - [ ] Project 2 (REQUIRED FEATURE) 
-        - [ ] Project 2 (STRETCH FEATURE) 
-        - [ ] Project 4 (STRETCH FEATURE) 
-        - [ ] Any time between / after
-        --> 
-        <h2 id="About">About the Event</h2>
-           <video controls loop width="100%" height="auto">
-             <source src="intro.mp4" type="video/mp4">
-             Your browser does not support the video tag.
-           </video>
-        <p>
-         Football is the world's most popular sport, bringing together billions of fans across every continent. Since the first FIFA World Cup was held in 1930, the tournament has grown into the most prestigious event in international football. Over the years, legendary nations such as Brazil, Germany, Italy, Argentina, France, and Spain have competed for football's greatest prize, creating unforgettable moments that inspire generations of fans.
-         <br>
-         <br>
-         Today, football supporters follow thousands of matches each year, from domestic leagues to international tournaments like the FIFA World Cup, UEFA Champions League, and continental championships. Every match generates valuable data, including standings, knockout brackets, team statistics, and performance metrics that help fans better understand the game.
-         <br>
-         <br>
-         KickPass was created to bring this information together in one place. Our platform provides match results, tournament standings, knockout brackets, team statistics, and performance analysis from major football competitions around the world. Whether you're tracking your favorite team, comparing team performance, or following a tournament's progression, KickPass helps you explore football beyond the final score.
-        </p>
+    <section class="hero revealable">
+         <div class="hero-content">
+          <div class="hero-left">
+            <h1>Explore Football Beyond the Final Score</h1>
+            <h2>FIFA WORLD CUP 2026™</h2>
+            <p>Analytics. Stats. History. All in one place.</p>
+          </div>
 
-        <h3 id="What To Expect">What to Expect</h3>
-        <h4>Tag Line</h4>
-        <ul>
-            <li> <b>Tournament Standings: </b> <i>Follow group standings and tournament progress with clear, organized tables.</i></li>
-            <li> <b>Analyze Team Performance: </b> <i>Compare team statistics, including goals, possession, shots, and passing accuracy.</i></li>
-            <li> <b>Trusted Ticket Access: </b> <i>Connecting fans with official ticket providers for a safer purchasing experience.</i></li>
-        </ul>
-
-        <!-- schedule
-
-        Purpose:
-        - Section for specific info about the event's schedule
-        - Contains images and descriptions of each activity
-
-        When To Modify:
-        - [ ] Project 2 (REQUIRED FEATURE) 
-        - [ ] Project 4 (STRETCH FEATURE) 
-        - [ ] Any time between / after
-        --> 
-        <h2 id="Interesting Facts">Interesting Facts About FIFA World Cup 2026</h2>
-
-        <img alt="Image description" src="48TeamsWC2026.jpg" class="fact-image" />
-        <h3>Most Teams in World Cup History</h3>
-        <p>For the first time ever, 48 national teams will compete in the FIFA World Cup. The expanded format gives more countries the opportunity to participate, making the tournament more diverse and competitive than ever before..</p>
-            
-        <img alt="Image description" src="104Matches.jpg" class="fact-image"/>
-        <h3>A Record-Breaking 104 Matches</h3>
-        <p>The 2026 FIFA World Cup will feature 104 matches, the highest number in the tournament's history. Fans can look forward to more exciting games and unforgettable moments throughout the competition..</p>
-
-        <img alt="Image description" src="3countryWC.png" class="fact-image"/>
-        <h3>First World Cup Hosted by Three Nations</h3>
-        <p>The 2026 tournament will be co-hosted by the United States, Canada, and Mexico, making it the first FIFA World Cup ever organized by three countries. This historic partnership will bring the world's biggest football event to more cities and millions of fans across North America..</p>
-
-        <!-- rsvp [PLACEHOLDER] [ADDED IN UNIT 6] -->
-        <div id="rsvp">
-        <h2>RSVP</h2>
-        <p id="rsvp-count">⭐ 3 fans have RSVP'd to this event!</p>
-            <div class="rsvp-container">
-                <div class="rsvp-para">
-                    <p>Will you be watching the FIFA World Cup 2026 Final live? Let fellow fans know you're tuning in! Enter your name, where you're watching from, and your email to RSVP.</p>
-                </div>
-                <div class="rsvp-participants">
-                    <p>🎟️ DJ from Texas has RSVP'd.</p>
-                    <p>🎟️ Amy from New York has RSVP'd.</p>
-                    <p>🎟️ Teresa from Montana has RSVP'd.</p>
-                </div>
-            </div>
- 
-            <!--- Sign RSVP Form --->
-            <div class="form-container">
-                <form id="rsvp-form" title="rsvp-form">
-                    <label for="rsvp-name">Name:</label>
-                    <input type="text" id="rsvp-name" name="rsvp-name" placeholder="Enter your name">
- 
-                    <label for="rsvp-location">Watching From:</label>
-                    <input type="text" id="rsvp-location" name="rsvp-location" placeholder="City or State">
- 
-                    <label for="rsvp-email">Email:</label>
-                    <input type="email" id="rsvp-email" name="rsvp-email" placeholder="you@example.com">
-                </form>
-                <!-- Submit button -->
-                <button id="rsvp-button">Submit RSVP</button>
-            </div>      
+          <div class="hero-right">
+            <img src="trophy.png">
+          </div>
         </div>
-        <!-- success modal [PLACEHOLDER] [ADDED IN UNIT 9] --> 
+        
 
-        <!-- links
+        <div class="hero-info">
 
-        Purpose:
-        - Links to other resources related to the event
+            <div class="info-item">
+                <div class="info-icon">
+                 🏆
+                </div>
 
-        When To Modify:
-        - [ ] Project 2 (STRETCH FEATURE) 
-        - [ ] Project 4 (STRETCH FEATURE) 
-        - [ ] Any time between / after
-        --> 
-        <h2>Links</h2>
+             <div class="info-text">
+                 <h3>FINAL</h3>
+            <p>July 19, 2026</p>
+        </div>
+    </div>
 
-        <!-- This <a> block is one link.  Copy and paste all 6 lines to create another link. -->
-        <a class="block" href="https://www.codepath.org">
-            <article>
-                <h3>Link title</h3>
-                <p>Link description</p>
-            </article>
-        </a>
+        <div class="info-item">
+                <div class="info-icon">
+                 🏟
+                </div>
+
+        <div class="info-text">
+            <h3>VENUE</h3>
+            <p>MetLife Stadium</p>
+        </div>
+    </div>
+
+    <div class="info-item">
+        <div class="info-icon">
+            📍
+        </div>
+
+        <div class="info-text">
+            <h3>LOCATION</h3>
+            <p>East Rutherford, NJ</p>
+        </div>
+    </div>
+
+    <div class="info-item">
+        <div class="info-icon">
+            🕒
+            </div>
+
+         <div class="info-text">
+                <h3>KICK-OFF</h3>
+             <p>3:00 PM EDT</p>
+            </div>
+        </div>
+
+     </div>
+        
+    </section>
+
+    <h2 class="stats-title">FIFA WORLD CUP 2026 IN NUMBERS</h2>
+
+    <!--Fifa world cup 2026 in numbers (OPEN)-->
+    <section class="stats revealable">
+         <div class="stats-card">
+         <div class="icon-box blue">
+            <i class="fa-solid fa-users"></i>
+         </div>
+
+         <div class="stats-text">
+            <h2>48</h2>
+            <h3>TEAMS</h3>
+            <p>Most in World Cup history</p>
+         </div>
+        </div>
+
+    <div class="stats-card">
+        <div class="icon-box green">
+            <i class="fa-solid fa-futbol"></i>
+        </div>
+
+        <div class="stats-text">
+            <h2>104</h2>
+            <h3>MATCHES</h3>
+            <p>A record-breaking tournament</p>
+         </div>
+    </div>
+
+    <div class="stats-card">
+        <div class="icon-box purple">
+            <i class="fa-solid fa-earth-americas"></i>
+        </div>
+
+        <div class="stats-text">
+            <h2>3</h2>
+            <h3>HOST NATIONS</h3>
+            <p>USA, Canada, Mexico</p>
+        </div>
+
+    </div>
+
+    <div class="stats-card">
+        <div class="icon-box yellow">
+            <i class="fa-solid fa-building"></i>
+        </div>
+
+        <div class="stats-text">
+            <h2>16</h2>
+            <h3>STADIUMS</h3>
+            <p>Across North America</p>
+        </div>
+
+    </div>
+    </section>
+    <!--Fifa world cup 2026 in numbers(CLOSE)-->
+
+
+    <!--Compare Teams(OPEN)-->
+  <section class="dashboard revealable">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+        <div class="tabs">
+
+            <button class="tab active" id="analytics-tab">
+                Team Analytics
+            </button>
+
+            <button class="tab" id="compare-tab">
+                Compare Teams
+            </button>
+
+        </div>
+
+        <!-- TEAM ANALYTICS -->
+
+        <div class="analytics-panel" id="analytics-panel">
+
+            <h2>Team Analytics</h2>
+
+            <select id="teamSelect" class="team-select">
+
+            </select>
+
+            <div class="stat">
+
+                <span>Goals</span>
+
+                <div class="progress-bar">
+                    <div class="progress goals"></div>
+                </div>
+
+                <span id="goalsValue">15</span>
+
+            </div>
+
+            <div class="stat">
+
+                <span>Possession</span>
+
+                <div class="progress-bar">
+                    <div class="progress possession"></div>
+                </div>
+
+                <span id="possessionValue">61%</span>
+
+            </div>
+
+            <div class="stat">
+
+                <span>Pass Accuracy</span>
+
+                <div class="progress-bar">
+                    <div class="progress passing"></div>
+                </div>
+
+                <span id="passingValue">91%</span>
+
+            </div>
+
+            <div class="stat">
+
+                <span>Shots</span>
+
+                <div class="progress-bar">
+                    <div class="progress shots"></div>
+                </div>
+
+                <span id="shotsValue">28</span>
+
+            </div>
+
+            <div class="stat">
+
+                <span>Clean Sheets</span>
+
+                <div class="progress-bar">
+                    <div class="progress clean"></div>
+                </div>
+
+                <span id="cleanValue">4</span>
+
+            </div>
+
+        </div>
+
+        <!-- COMPARE -->
+
+        <div class="compare-panel hidden" id="compare-panel">
+
+            <h2>Compare Teams</h2>
+
+            <div class="compare-select">
+
+                <select id="team1">
+
+                </select>
+
+                <div class="vs">
+
+                    VS
+
+                </div>
+
+                <select id="team2">
+
+                </select>
+
+            </div>
+
+            <button class="compare-btn">
+
+                Compare
+
+            </button>
+
+            <div class="compare-header">
+                <h3 id="leftTeamName">Team 1</h3>
+                <span class="vs">VS</span>
+                <h3 id="rightTeamName">Team 2</h3>
+            </div>
+
+
+            <div class="compare-result">
+
+            <div class="compare-row">
+                 <span id="leftGoals">0</span>
+                 <div class="compare-label">Goals</div>
+                 <span id="rightGoals">0</span>
+            </div>
+
+            <div class="compare-row">
+                <span id="leftPossession">0%</span>
+                <div class="compare-label">Possession</div>
+                <span id="rightPossession">0%</span>
+             </div>
+
+            <div class="compare-row">
+                 <span id="leftPassing">0%</span>
+                <div class="compare-label">Pass Accuracy</div>
+                <span id="rightPassing">0%</span>
+            </div>
+
+             <div class="compare-row">
+                 <span id="leftShots">0</span>
+                 <div class="compare-label">Shots</div>
+                 <span id="rightShots">0</span>
+            </div>
+
+            <div class="compare-row">
+                 <span id="leftClean">0</span>
+                <div class="compare-label">Clean Sheets</div>
+                <span id="rightClean">0</span>
+            </div>
+
+</div>
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <h2>Group Standings</h2>
+
+        <div class="group-buttons">
+
+            <button class="group active">A</button>
+            <button class="group">B</button>
+            <button class="group">C</button>
+            <button class="group">D</button>
+            <button class="group">E</button>
+            <button class="group">F</button>
+            <button class="group">G</button>
+            <button class="group">H</button>
+            <button class="group">I</button>
+            <button class="group">J</button>
+            <button class="group">K</button>
+            <button class="group">L</button>
+
+        </div>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Team</th>
+                    <th>P</th>
+                    <th>W</th>
+                    <th>D</th>
+                    <th>L</th>
+                    <th>GD</th>
+                    <th>Pts</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="groupTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+    <!--Compare Teams (CLOSE)-->
+
+    <section class="bottom-dashboard">
+
+    <div class="top-scorers-card">
+
+        <h2>TOP GOALSCORERS</h2>
+
+        <table class="scorer-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Rank</th>
+                    <th>Player</th>
+                    <th>Goals</th>
+                    <th>Assists</th>
+                    <th>Minutes</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="scorerTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    </section>
+
+    <div class="timeline-card revealable">
+
+    <h2>TOURNAMENT TIMELINE</h2>
+
+    <div class="timeline">
+
+        <div class="stage active" data-stage="Group Stage">
+            <div class="circle">🏟️</div>
+            <span>Group Stage</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="stage" data-stage="Round of 32">
+            <div class="circle">32</div>
+            <span>Round of 32</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="stage" data-stage="Round of 16">
+            <div class="circle">16</div>
+            <span>Round of 16</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="stage" data-stage="Quarter Finals">
+            <div class="circle">8</div>
+            <span>Quarter Finals</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="stage" data-stage="Semi Finals">
+            <div class="circle">4</div>
+            <span>Semi Finals</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="stage final" data-stage="Final">
+            <div class="circle">🏆</div>
+            <span>Final</span>
+        </div>
+
+    </div>
+
+    <div class="timeline-message">
+
+        <div class="info-icon">
+            ⓘ
+        </div>
+
+        <div>
+
+            <h3 id="timelineTitle">
+                The group stage 
+            </h3>
+
+            <p id="timelineText">
+                Check out the standings and key statistics from all 12 groups.
+            </p>
+
+            <p id="timelineDate" class="timeline-date">
+                June 11 – June 27, 2026
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <section class="ticket-banner">
+
+    <div class="ticket-left">
+
+        <div class="ticket-icon">
+            🎟️
+        </div>
+
+        <div>
+
+            <h3>Get your official FIFA World Cup 2026™ tickets</h3>
+
+            <p>
+                Secure your seat for the biggest football event in the world.
+            </p>
+
+        </div>
+
+    </div>
+
+    <a
+        href="https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/tickets"
+        target="_blank"
+        class="ticket-btn">
+
+        Buy Tickets on FIFA.com ↗
+
+    </a>
+
+</section>
+
+
+
+<section class="prediction-section revealable">
+
+    <h2 id="fan-prediction">🏆 FAN PREDICTIONS</h2>
+
+    <p class="prediction-subtitle">
+        Predict the FIFA World Cup 2026 Champion
+    </p>
+
+    <div class="prediction-container">
+
+        <!-- LEFT -->
+
+        <div class="prediction-card">
+
+            <h3>Make Your Prediction</h3>
+
+            <input id="name" type="text" placeholder="Your name">
+
+            <input id="state" type="text" placeholder="City or State">
+
+            <input id="email" type="email" placeholder="Email">
+
+            <select id="champion">
+
+                <option value="">Choose Champion</option>
+
+            </select>
+
+            <button id="submitPrediction">
+                Submit Prediction
+            </button>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="prediction-card">
+
+            <h3>Latest Predictions</h3>
+
+            <div id="predictionList"></div>
+
+        </div>
+
+    </div>
+
+    <div class="leaderboard-card">
+
+        <h3>🏆 Prediction Leaderboard</h3>
+
+        <div id="predictionStats"></div>
+
+    </div>
+
+</section>
+
+<!-- Success Modal -->
+
+<div id="success-modal" class="modal">
+
+    <div class="modal-container">
+
+        <div class="modal-text">
+
+            <h2>🏆 Prediction Saved!</h2>
+
+            <p id="modal-text"></p>
+
+            <button id="closeModal">Awesome!</button>
+
+        </div>
+
+        <div class="modal-image">
+
+            <img
+                id="modal-image"
+                src="soccer-ball.png"
+                alt="Soccer Ball">
+
+        </div>
+
+    </div>
+
+</div>
             
-        <!-- footer [PLACEHOLDER] [ADDED IN UNIT 3] -->
-        <!-- script [PLACEHOLDER] [ADDED IN UNIT 5] -->
+        <script type="text/javascript" src="team.js"></script>
+        <script type="text/javascript" src="topScorers.js"></script>
+        <script type="text/javascript" src="dashboard.js"></script>
         <script type="text/javascript" src="script.js"></script>
     </body>
 </html>
+
